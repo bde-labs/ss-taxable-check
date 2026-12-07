@@ -1,0 +1,35 @@
+samples/fail.json[1] inputs error: box 5 5000 is not box 3 6000 minus box 4 500 (5500)
+samples/fail.json[1] lines: 1=5000 2=2500 3=1000 4=0 5=0 6=3500 7=0 8=3500 9=25000 stop=line10 taxable=0
+samples/fail.json[2] inputs error: line 3 stated 40300, recomputed 40500
+samples/fail.json[2] diagnose info: line 3 stated 40300 is reproduced by cause=savings-bond-interest-not-added-back
+samples/fail.json[2] tiers error: Form 1040 line 6b stated 6105, recomputed 6275
+samples/fail.json[2] diagnose info: Form 1040 line 6b stated 6105 is reproduced by cause=savings-bond-interest-not-added-back
+samples/fail.json[2] lines: 1=10000 2=5000 3=40500 4=0 5=0 6=45500 7=0 8=45500 9=32000 10=13500 11=12000 12=1500 13=12000 14=6000 15=5000 16=1275 17=6275 18=8500 19=6275 taxable=6275
+samples/fail.json[3] tiers error: line 19 stated 5000, recomputed 6275
+samples/fail.json[3] diagnose info: line 19 stated 5000 is reproduced by cause=half-tier-only
+samples/fail.json[3] lines: 1=10000 2=5000 3=40500 4=0 5=0 6=45500 7=0 8=45500 9=32000 10=13500 11=12000 12=1500 13=12000 14=6000 15=5000 16=1275 17=6275 18=8500 19=6275 taxable=6275
+samples/fail.json[4] tiers error: line 19 stated 64850, recomputed 8500
+samples/fail.json[4] diagnose info: line 19 stated 64850 is reproduced by cause=cap-missing
+samples/fail.json[4] lines: 1=10000 2=5000 3=100000 4=0 5=0 6=105000 7=0 8=105000 9=25000 10=80000 11=9000 12=71000 13=9000 14=4500 15=4500 16=60350 17=64850 18=8500 19=8500 taxable=8500
+samples/fail.json[5] tiers error: Form 1040 line 6b stated 0, recomputed 2500
+samples/fail.json[5] diagnose info: Form 1040 line 6b stated 0 is reproduced by cause=wrong-base-amount
+samples/fail.json[5] lines: 1=20000 2=10000 3=20000 4=0 5=0 6=30000 7=0 8=30000 9=25000 10=5000 11=9000 12=0 13=5000 14=2500 15=2500 16=0 17=2500 18=17000 19=2500 taxable=2500
+samples/fail.json[6] mfs-with-spouse error: Form 1040 line 6b stated 0, recomputed 3400
+samples/fail.json[6] diagnose info: Form 1040 line 6b stated 0 is reproduced by cause=mfs-together-base-used
+samples/fail.json[6] lines: 1=4000 2=2000 3=8000 4=0 5=0 6=10000 7=0 8=10000 17=8500 18=3400 19=3400 taxable=3400
+samples/fail.json[7] tiers error: Form 1040 line 6b stated 275, recomputed 0
+samples/fail.json[7] diagnose info: Form 1040 line 6b stated 275 is reproduced by cause=adjustments-not-subtracted
+samples/fail.json[7] lines: 1=5600 2=2800 3=29750 4=0 5=0 6=32550 7=1000 8=31550 9=32000 stop=line10 taxable=0
+samples/fail.json[8] tiers error: line 6 stated 28990, recomputed 31980
+samples/fail.json[8] diagnose info: line 6 stated 28990 is reproduced by cause=half-benefits-not-added
+samples/fail.json[8] tiers error: Form 1040 line 6b stated 1995, recomputed 2990
+samples/fail.json[8] diagnose info: Form 1040 line 6b stated 1995 is reproduced by cause=half-benefits-not-added
+samples/fail.json[8] lines: 1=5980 2=2990 3=28990 4=0 5=0 6=31980 7=0 8=31980 9=25000 10=6980 11=9000 12=0 13=6980 14=3490 15=2990 16=0 17=2990 18=5083 19=2990 taxable=2990
+samples/fail.json[9] inputs info: box 4 repayments 6000 are more than box 3 gross benefits 5000: none of the benefits are taxable
+samples/fail.json[9] inputs error: Form 1040 line 6b stated 500, recomputed 0
+samples/fail.json[9] lines: 1=-1000 stop=line1 taxable=0
+samples/fail.json[10] tiers error: Form 1040 line 6b stated 1000, recomputed 2990
+samples/fail.json[10] diagnose info: Form 1040 line 6b stated 1000: no listed cause reproduces it
+samples/fail.json[10] lines: 1=5980 2=2990 3=28990 4=0 5=0 6=31980 7=0 8=31980 9=25000 10=6980 11=9000 12=0 13=6980 14=3490 15=2990 16=0 17=2990 18=5083 19=2990 taxable=2990
+total: records=10 error=12 warning=0 info=11
+not tax advice; not checked: lump-sum election, railroad tier 2, IRA deduction worksheets, taxes on benefits of non-residents
