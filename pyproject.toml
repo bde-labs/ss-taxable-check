@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ss-taxable-check"
+version = "0.1.0"
+description = "Recompute IRS Publication 915 Worksheet 1 taxable Social Security benefits with exact fractions and name the wrong line."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["tax", "social-security", "irs", "publication-915", "worksheet", "fintech", "validation", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial :: Accounting",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+ss-taxable-check = "ss_taxable_check.__main__:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/ss-taxable-check"
+Repository = "https://github.com/bde-labs/ss-taxable-check"
+Issues = "https://github.com/bde-labs/ss-taxable-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["ss_taxable_check*"]
